@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant - Study Smarter with AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="gradient-bg">
+            <div class="gradient-circle gradient-circle-1"></div>
+            <div class="gradient-circle gradient-circle-2"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge fade-in">
+                        <span>🚀 AI-Powered Learning</span>
+                    </div>
+                    
+                    <h1 class="hero-title fade-in-up">
+                        Study Smarter <br />
+                        <span class="gradient-text">with AI</span>
+                    </h1>
+                    
+                    <p class="hero-description fade-in-up">
+                        Transform your learning experience with AI-powered tools that help you generate notes, 
+                        solve doubts instantly, and master any subject with personalized assistance.
+                    </p>
+                    
+                    <button class="btn-primary fade-in-up" onclick="scrollToSection('features')">
+                        <span>Get Started</span>
+                        <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                    
+                    <div class="hero-stats fade-in">
+                        <div class="stat-item">
+                            <div class="pulse-dot pulse-green"></div>
+                            <span>10,000+ Students</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="pulse-dot pulse-blue"></div>
+                            <span>24/7 AI Support</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image fade-in-right">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1771408427146-09be9a1d4535?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwc3R1ZHlpbmclMjBsYXB0b3AlMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3MzkwMzc0MXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Student studying with laptop">
+                        <div class="image-overlay"></div>
+                    </div>
+                    
+                    <div class="floating-card floating-card-1">
+                        <div class="card-label">Success Rate</div>
+                        <div class="card-value">98%</div>
+                    </div>
+                    
+                    <div class="floating-card floating-card-2">
+                        <div class="card-label">Avg. Grade</div>
+                        <div class="card-value">A+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="gradient-bg">
+            <div class="gradient-circle gradient-circle-3"></div>
+            <div class="gradient-circle gradient-circle-4"></div>
+        </div>
+        
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">
+                    <span>Features</span>
+                </div>
+                <h2 class="section-title">
+                    Everything You Need to <span class="gradient-text">Excel</span>
+                </h2>
+                <p class="section-description">
+                    Powerful AI-driven tools designed to help students learn smarter, not harder
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon icon-blue">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Notes Generator</h3>
+                    <p class="feature-description">
+                        Transform your lectures and study materials into comprehensive, well-organized notes instantly with AI.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-purple">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Doubt Solver</h3>
+                    <p class="feature-description">
+                        Get instant answers to your questions 24/7. Our AI understands context and provides detailed explanations.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-pink">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/>
+                            <path d="M8.5 8.5v.01"/>
+                            <path d="M16 15.5v.01"/>
+                            <path d="M12 12v.01"/>
+                            <path d="M11 17v.01"/>
+                            <path d="M7 14v.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Quiz Practice</h3>
+                    <p class="feature-description">
+                        Test your knowledge with AI-generated quizzes tailored to your learning pace and subject matter.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-indigo">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                            <path d="M5 3v4"/>
+                            <path d="M19 17v4"/>
+                            <path d="M3 5h4"/>
+                            <path d="M17 19h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Learning</h3>
+                    <p class="feature-description">
+                        Personalized learning paths that adapt to your strengths and weaknesses for optimal progress.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="features-cta">
+                <p>Ready to experience the future of learning?</p>
+                <button class="btn-primary">Explore All Features</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="gradient-bg">
+            <div class="gradient-circle gradient-circle-5"></div>
+        </div>
+        
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1770233621425-5d9ee7a0a700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwYnJhaW4lMjBkaWdpdGFsfGVufDF8fHx8MTc3Mzg2MDMzN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="AI Technology">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="decorative-circle decorative-circle-1"></div>
+                    <div class="decorative-circle decorative-circle-2"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="badge">
+                        <span>About Us</span>
+                    </div>
+                    
+                    <h2 class="section-title">
+                        Your Personal <span class="gradient-text">AI Study Partner</span>
+                    </h2>
+                    
+                    <p class="about-text">
+                        Our AI Study Assistant is built with cutting-edge artificial intelligence to revolutionize 
+                        the way students learn. We understand that every student has unique learning needs, and our 
+                        platform adapts to your individual style.
+                    </p>
+                    
+                    <p class="about-text">
+                        Whether you're preparing for exams, trying to understand complex topics, or just need help 
+                        organizing your study materials, our AI is here to help you succeed. Join thousands of students 
+                        who are already achieving better grades with smarter studying.
+                    </p>
+                    
+                    <div class="highlights">
+                        <div class="highlight-item">
+                            <div class="check-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Powered by advanced AI technology</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="check-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Available 24/7 for instant support</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="check-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Works with all subjects and topics</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="check-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Secure and privacy-focused</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary">Learn More About Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="gradient-bg">
+            <div class="gradient-circle gradient-circle-6"></div>
+            <div class="gradient-circle gradient-circle-7"></div>
+        </div>
+        
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">
+                    <span>Why Choose Us</span>
+                </div>
+                <h2 class="section-title">
+                    Benefits for <span class="gradient-text">Every Student</span>
+                </h2>
+                <p class="section-description">
+                    Discover how our AI Study Assistant can transform your learning experience and help you achieve academic excellence
+                </p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon icon-blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">Save Time</h3>
+                        <p class="benefit-description">
+                            Cut your study time in half with AI-generated summaries and intelligent note organization.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon icon-purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                            <polyline points="17 6 23 6 23 12"/>
+                        </svg>
+                    </div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">Improve Grades</h3>
+                        <p class="benefit-description">
+                            Students using our platform report an average grade improvement of 15-20%.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon icon-pink">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <circle cx="12" cy="12" r="6"/>
+                            <circle cx="12" cy="12" r="2"/>
+                        </svg>
+                    </div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">Stay Focused</h3>
+                        <p class="benefit-description">
+                            Personalized study plans keep you on track and help you achieve your academic goals.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon icon-indigo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">Build Confidence</h3>
+                        <p class="benefit-description">
+                            Instant doubt resolution and practice quizzes help you feel prepared for any exam.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value gradient-text">10,000+</div>
+                    <div class="stat-label">Active Students</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value gradient-text">1M+</div>
+                    <div class="stat-label">Questions Solved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value gradient-text">98%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value gradient-text">24/7</div>
+                    <div class="stat-label">AI Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta">
+        <div class="gradient-bg">
+            <div class="gradient-circle gradient-circle-8"></div>
+        </div>
+        
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-pattern"></div>
+                
+                <div class="cta-content">
+                    <div class="cta-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="cta-title">
+                        Ready to Transform Your <span class="gradient-text">Learning Journey?</span>
+                    </h2>
+                    
+                    <p class="cta-description">
+                        Join thousands of students who are already achieving better grades with AI-powered learning. 
+                        Start your journey to academic excellence today – it's completely free to get started!
+                    </p>
+                    
+                    <div class="cta-buttons">
+                        <button class="btn-primary">
+                            <span>Start Learning Now</span>
+                            <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <button class="btn-secondary">
+                            <span>View Demo</span>
+                        </button>
+                    </div>
+                    
+                    <div class="trust-badges">
+                        <div class="trust-badge">
+                            <span class="check-mark">✓</span>
+                            <span>No Credit Card Required</span>
+                        </div>
+                        <div class="trust-badge">
+                            <span class="check-mark">✓</span>
+                            <span>Free to Start</span>
+                        </div>
+                        <div class="trust-badge">
+                            <span class="check-mark">✓</span>
+                            <span>Cancel Anytime</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="decorative-circle decorative-circle-3"></div>
+                <div class="decorative-circle decorative-circle-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="gradient-bg">
+            <div class="gradient-circle gradient-circle-9"></div>
+            <div class="gradient-circle gradient-circle-10"></div>
+        </div>
+        
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">
+                    <span>Get in Touch</span>
+                </div>
+                <h2 class="section-title">
+                    We'd Love to <span class="gradient-text">Hear from You</span>
+                </h2>
+                <p class="section-description">
+                    Have questions? Need support? Our team is here to help you succeed
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-intro">
+                        <h3>Contact Information</h3>
+                        <p>Reach out to us through any of these channels, and we'll get back to you as soon as possible.</p>
+                    </div>
+                    
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon icon-blue">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Email</div>
+                                <a href="mailto:support@aistudyassistant.com" class="contact-value">support@aistudyassistant.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon icon-purple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Phone</div>
+                                <a href="tel:+1234567890" class="contact-value">+91 xxxxx xxxxx</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon icon-pink">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Location</div>
+                                <div class="contact-value">India,dehradun 94105</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="business-hours">
+                        <h4>Business Hours</h4>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Monday - Friday</span>
+                                <span class="hours-time">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Saturday</span>
+                                <span class="hours-time">10:00 AM - 4:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Sunday</span>
+                                <span class="hours-time">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <h3>Send us a Message</h3>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="email@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="How can we help?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us more about your inquiry..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-full">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <footer class="footer">
+                <p>&copy; 2026 AI Study Assistant. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Support</a>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll function
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.fade-in, .fade-in-up, .fade-in-right, .section-header, .feature-card, .benefit-card, .stat-card');
+            animatedElements.forEach(el => observer.observe(el));
+            
+            // Form submission
+            document.querySelector('.contact-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                e.target.reset();
+            });
+        });
+    </script>
+</body>
+</html>
